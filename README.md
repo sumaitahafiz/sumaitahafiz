@@ -60,14 +60,6 @@ I'm a Computer Science graduate passionate about building web applications and e
   <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
 </p>
 
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumaitahafiz&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
-
----
-
 <p align="center">
   <i>Always learning, always building, and always growing. 🚀</i>
 </p>
