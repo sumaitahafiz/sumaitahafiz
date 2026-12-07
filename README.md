@@ -62,12 +62,6 @@ I'm a Computer Science graduate passionate about building web applications and e
 
 ---
 
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sumaitahafiz&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-</p>
-
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumaitahafiz&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
